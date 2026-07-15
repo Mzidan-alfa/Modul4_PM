@@ -1,0 +1,14 @@
+torch
+transformers
+diffusers
+accelerate
+datasets
+sentencepiece
+langchain
+langchain-community
+faiss-cpu
+scikit-learn
+matplotlib
+numpy
+pandas
+jupyter
